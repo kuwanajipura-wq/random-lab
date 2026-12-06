@@ -3,3 +3,9 @@ Debian package: https://packages.debian.org/timgm6mb-soundfont
 The SoundFont itself is not bundled. Rendered audio licensing for commercial redistribution has not been independently verified.
 
 v7.6: five additional original sequences rendered using the same SoundFont; no existing melodies intentionally used.
+
+v7.9: five original short cues rendered using the same TimGM6mb SoundFont; same licensing caveat.
+
+v8.0: 31 new original algorithmic arrangements rendered with TimGM6mb.
+
+v8.1: 11 original short fanfares rendered with TimGM6mb; same licensing caveat.
