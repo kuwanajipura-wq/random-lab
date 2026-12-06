@@ -1,0 +1,5 @@
+Original musical sequences created for Random Lab v7.5. Rendered using FluidSynth and TimGM6mb SoundFont (Tim Brechbill, David Bolton; GPL-2). SoundFont source: https://github.com/musescore/musescore-old/commit/90c33ef9d87b3f5ff92efd3b07d89eb455fb1fef
+Debian package: https://packages.debian.org/timgm6mb-soundfont
+The SoundFont itself is not bundled. Rendered audio licensing for commercial redistribution has not been independently verified.
+
+v7.6: five additional original sequences rendered using the same SoundFont; no existing melodies intentionally used.
